@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Studios | Digital Reality</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Rajdhani:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+
+    <canvas id="neural-canvas"></canvas>
+    <div class="overlay-vignette"></div>
+
+    <header id="navbar">
+        <div class="container nav-wrapper">
+            <div class="logo">NEXUS<span class="highlight">.SYS</span></div>
+            
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home" data-text="Main">Main</a></li>
+                <li><a href="#projects" data-text="Projects">Projects</a></li>
+                <li><a href="#team" data-text="Operatives">Team</a></li>
+                <li><a href="#contact" class="btn-discord"><i class="fab fa-discord"></i> Discord</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="status-badge">● SYSTEM ONLINE</div>
+            <h1 class="glitch-title" data-text="BEYOND REALITY">BEYOND REALITY</h1>
+            <p class="hero-desc">Criamos experiências imersivas onde o código encontra o caos. O futuro do entretenimento começa aqui.</p>
+            <div class="cta-group">
+                <a href="#projects" class="btn btn-primary">EXPLORAR UNIVERSOS</a>
+                <a href="#contact" class="btn btn-glass">INICIAR CONTATO</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section-pad">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">PROJECTS <span class="line"></span></h2>
+                <p>Nossas criações ativas no Metaverso.</p>
+            </div>
+
+            <div class="grid-projects">
+                <article class="project-card reveal" data-tilt>
+                    <div class="card-thumb">
+                        <div class="img-overlay"></div>
+                        <img src="assets/anos-anos-voldigoad.gif" alt="Game One" onerror="this.src='https://via.placeholder.com/600x340/1a1a2e/00f3ff'">
+                    </div>
+                    <div class="card-body">
+                        <h3>YOUR GAME FOR UNIVERSE ID</h3>
+                        <p>auto complete peak ccu/visits/image</p>
+                        <div class="stats-row">
+                            <span class="stat"><i class="fas fa-signal"></i> 12.5k Online</span>
+                            <span class="stat"><i class="fas fa-eye"></i> 45M Visitas</span>
+                        </div>
+                        <a href="#" class="btn-play">JOGAR AGORA</a>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" data-tilt>
+                    <div class="card-thumb">
+                        <div class="img-overlay"></div>
+                        <img src="assets/d78b169e1d811d807b526bb43119cd15.gif" alt="Game One" onerror="this.src='https://via.placeholder.com/600x340/1a1a2e/00f3ff'">
+                    </div>
+                    <div class="card-body">
+                        <h3>YOUR GAME FOR UNIVERSE ID</h3>
+                        <p>auto complete peak ccu/visits/image</p>
+                        <div class="stats-row">
+                            <span class="stat"><i class="fas fa-signal"></i> 12.5k Online</span>
+                            <span class="stat"><i class="fas fa-eye"></i> 45M Visitas</span>
+                        </div>
+                        <a href="#" class="btn-play">JOGAR AGORA</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section-pad">
+        <div class="container contact-wrapper reveal">
+            <div class="contact-info">
+                <h2>JOIN THE <br><span class="highlight">NETWORK</span></h2>
+                <p>Procurando parcerias ou quer encomendar um sistema? Envie um sinal criptografado diretamente para nossa central.</p>
+                <ul class="features">
+                    <li><i class="fas fa-check-circle"></i> Scripts Otimizados (Luau/Python)</li>
+                    <li><i class="fas fa-check-circle"></i> UI Design (Dark/Sci-Fi)</li>
+                    <li><i class="fas fa-check-circle"></i> Modelagem de Sistemas</li>
+                    <li><i class="fas fa-check-circle"></i> Diretamente para seu canal do discord por webhook</li>
+                </ul>
+            </div>
+
+            <div class="form-box glass-panel">
+                <form id="discordForm">
+                    <div class="input-group">
+                        <label>Identificação (Nome)</label>
+                        <input type="text" id="senderName" required placeholder="Ex: Dog Developer">
+                    </div>
+                    <div class="input-group">
+                        <label>Contato (Discord/Email)</label>
+                        <input type="text" id="senderContact" required placeholder="Ex: User#0000">
+                    </div>
+                    <div class="input-group">
+                        <label>Mensagem</label>
+                        <textarea id="senderMsg" rows="4" required placeholder="Descreva seu projeto..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-submit" id="submitBtn">
+                        ENVIAR DADOS <i class="fas fa-paper-plane"></i>
+                    </button>
+                    <p id="formStatus" class="status-msg"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">NEXUS STUDIOS © 2026 FOR THE DOG</div>
+            <div class="socials">
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script/particles.js"></script>
+    <script src="script/webhook.js"></script>
+    <script src="script/main.js"></script>
+</body>
+</html>
